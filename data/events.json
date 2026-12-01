@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "updated_at": "2026-12-01T01:32:10.891738+00:00",
+  "updated_at": "2026-12-01T02:32:11.517468+00:00",
   "calendar_url": "https://calendar.google.com/calendar/u/0/r?cid=c_a2d9943ce76d59dc4949b033e9d5084858517d477d6ebe16021be2fb65ad723e%40group.calendar.google.com",
   "events": [
     {
@@ -1512,12 +1512,12 @@
       "link": ""
     },
     {
-      "title": "",
+      "title": "Liberation in the Heavy Limit",
       "speaker": "Gordon Rogelberg",
       "affiliation": "Yale University",
       "time": "2:00 PM",
       "location": "SCGP Common Room",
-      "description": "",
+      "description": "The four-point function of a heavy operator in a CFT can describe two semiclassical objects propagating in AdS. The simplest possibility is that, like geodesics in empty AdS, the two objects do not interact at leading order. In this case the leading logarithm of the correlator is fixed by the identity and its crossing image. We call this behavior liberation, and I will ask when the bootstrap guarantees it. Subexponential growth of the correlator at the diagonal crossing-symmetric point is equivalent both to sparseness of the light spectrum (the analog of the Hartman–Keller–Stoica condition for the torus) and to liberation on two disjoint wedges of the causal diamond. A condition on twists extends liberation to everything outside an open band around the crossing-symmetric line. The band is not an artifact of the method, since inside it composites of large-spin constituents have a phase in which the connected correlator dominates, even in free theory. A gas of heavy fragments can also be liberated, and finer observables distinguish bulk states that are localized, quasi-localized, or delocalized. In two dimensions, liberation fails unless the central charge grows faster than the dimension. I will conclude by discussing the open problem of “huge” operators whose dimension is of order the central charge.\n\nBased on work with Sridip Pal (2611.11594) and with David Poland (2603.28853).",
       "date": "2026-12-10",
       "series": "Journal Club",
       "link": ""
