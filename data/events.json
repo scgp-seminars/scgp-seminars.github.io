@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "updated_at": "2026-12-02T20:32:10.342720+00:00",
+  "updated_at": "2026-12-02T21:32:11.710291+00:00",
   "calendar_url": "https://calendar.google.com/calendar/u/0/r?cid=c_a2d9943ce76d59dc4949b033e9d5084858517d477d6ebe16021be2fb65ad723e%40group.calendar.google.com",
   "events": [
     {
@@ -1490,12 +1490,12 @@
       "link": ""
     },
     {
-      "title": "",
+      "title": "Conformal field theory as a noncommutative space",
       "speaker": "Dalimil Mazac",
-      "affiliation": "",
+      "affiliation": "IPhT Saclay",
       "time": "2:00 PM",
       "location": "SCGP Common Room",
-      "description": "",
+      "description": "I will present a reformulation of two-dimensional conformal field theory in the language of noncommutative geometry. To any unitary 2d CFT with c>1, it assigns a von Neumann algebra: the algebra of bounded functions on a noncommutative space. Virasoro symmetry is replaced by the action of a quantum group, and Virasoro crossing becomes associativity of the algebra. Liouville theory arises as the simplest example: the quantum group acting on itself. The construction can be viewed as an irrational counterpart of the categorical approach of Moore-Seiberg and Fuchs-Runkel-Schweigert to rational CFT. Every Virasoro family is realized by bounded operators transforming irreducibly under the quantum group. Based on https://arxiv.org/abs/2611.06907.",
       "date": "2026-12-03",
       "series": "Journal Club",
       "link": ""
