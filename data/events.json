@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "updated_at": "2026-12-08T23:32:11.136367+00:00",
+  "updated_at": "2026-12-09T00:32:10.823993+00:00",
   "calendar_url": "https://calendar.google.com/calendar/u/0/r?cid=c_a2d9943ce76d59dc4949b033e9d5084858517d477d6ebe16021be2fb65ad723e%40group.calendar.google.com",
   "events": [
     {
@@ -1510,17 +1510,6 @@
       "date": "2026-12-03",
       "series": "Journal Club",
       "link": ""
-    },
-    {
-      "title": "Thermodynamic Bethe Ansatz for the Toda chain from inverse scattering transform",
-      "speaker": "Alberto Brollo",
-      "affiliation": "TUM",
-      "time": "11:00 AM",
-      "location": "Online (Zoom)",
-      "description": "Paper: https://arxiv.org/abs/2611.03857",
-      "date": "2026-12-08",
-      "series": "Thermal Seminar",
-      "link": "https://stonybrook.zoom.us/j/92213356520?pwd=r0DTxb2iSxo23apSf7HEYeaICF9fGa.1"
     },
     {
       "title": "",
