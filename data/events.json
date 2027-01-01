@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "America/New_York",
-  "updated_at": "2026-12-31T23:32:13.007920+00:00",
+  "updated_at": "2027-01-01T00:32:11.620615+00:00",
   "calendar_url": "https://calendar.google.com/calendar/u/0/r?cid=c_a2d9943ce76d59dc4949b033e9d5084858517d477d6ebe16021be2fb65ad723e%40group.calendar.google.com",
   "events": [
     {
@@ -1623,6 +1623,17 @@
     },
     {
       "title": "",
+      "speaker": "Joydeep Chakravarty",
+      "affiliation": "Harvard",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-01-13",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
       "speaker": "",
       "affiliation": "",
       "time": "2:00 PM",
@@ -1645,6 +1656,17 @@
     },
     {
       "title": "",
+      "speaker": "Kolya Dedushenko",
+      "affiliation": "SIMIS",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-01-20",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
       "speaker": "",
       "affiliation": "",
       "time": "2:00 PM",
@@ -1664,6 +1686,17 @@
       "date": "2027-01-26",
       "series": "Thermal Seminar",
       "link": "https://stonybrook.zoom.us/j/92213356520?pwd=r0DTxb2iSxo23apSf7HEYeaICF9fGa.1"
+    },
+    {
+      "title": "",
+      "speaker": "Zheng Zhou",
+      "affiliation": "Harvard",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-01-27",
+      "series": "Wednesday Seminar",
+      "link": ""
     },
     {
       "title": "",
@@ -1692,6 +1725,17 @@
       "speaker": "",
       "affiliation": "",
       "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-02-03",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
       "location": "SCGP Common Room",
       "description": "",
       "date": "2027-02-04",
@@ -1714,6 +1758,17 @@
       "speaker": "",
       "affiliation": "",
       "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-02-17",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
       "location": "SCGP Common Room",
       "description": "",
       "date": "2027-02-18",
@@ -1725,10 +1780,32 @@
       "speaker": "",
       "affiliation": "",
       "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-02-24",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
       "location": "SCGP Common Room",
       "description": "",
       "date": "2027-02-25",
       "series": "Journal Club",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Davide Gaiotto",
+      "affiliation": "Perimeter institute",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-03-03",
+      "series": "Wednesday Seminar",
       "link": ""
     },
     {
@@ -1766,6 +1843,17 @@
     },
     {
       "title": "",
+      "speaker": "Yue-Zhou Li",
+      "affiliation": "Caltech",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-03-24",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
       "speaker": "",
       "affiliation": "",
       "time": "2:00 PM",
@@ -1773,6 +1861,17 @@
       "description": "",
       "date": "2027-03-25",
       "series": "Journal Club",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Pietro Pelliconi",
+      "affiliation": "Princeton Univeristy",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-03-31",
+      "series": "Wednesday Seminar",
       "link": ""
     },
     {
@@ -1795,6 +1894,303 @@
       "description": "",
       "date": "2027-04-08",
       "series": "Journal Club",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Ami Katz",
+      "affiliation": "Boston University",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-04-14",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Ross Dempsey",
+      "affiliation": "MIT",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-04-21",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Silviu Pufu",
+      "affiliation": "Princeton Univeristy",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-04-28",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "David Poland",
+      "affiliation": "Yale univeristy",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-05-05",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Leopoldo Panda Zayas",
+      "affiliation": "",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-05-12",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Pedro Vieira",
+      "affiliation": "Perimeter institute",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-05-19",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Nathan Benjamin",
+      "affiliation": "USC",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-05-26",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Filippo Nardi",
+      "affiliation": "NYU",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-06-02",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-06-09",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-06-16",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-06-23",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-06-30",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-07-07",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "",
+      "affiliation": "",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-07-14",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Brandon Rayhaun",
+      "affiliation": "IAS",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-09-09",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "Optimizing ice cubes",
+      "speaker": "Israel Klich",
+      "affiliation": "University  of Virginia",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "The Mpemba effect—the counterintuitive possibility that a hotter system can cool faster than a colder one—is part of a broader class of anomalous relaxation phenomena in which distance from equilibrium does not determine relaxation time. I will describe how such effects arise from the spectral structure of stochastic dynamics: different initial states excite the slow relaxation modes with different amplitudes, and an initially distant state may relax rapidly if its overlap with the dominant slow mode is small or vanishes. I will then introduce the idea of an “optimal ice cube”: a suitably prepared auxiliary system which, when briefly coupled to the system of interest, suppresses its slowest relaxation mode and thereby accelerates equilibration. This provides a simple framework for designing optimal thermalization protocols and illustrates how nonequilibrium resources can be used to control relaxation.",
+      "date": "2027-09-16",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "A backreacted bouncing geodesic in 2D",
+      "speaker": "Gauri Batra",
+      "affiliation": "Stanford University",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "In holography, analytically continued finite temperature correlation functions exhibit a “t_c singularity” whose bulk origin is a null geodesic “bouncing off” the black hole singularity. In this talk, I will describe how certain quantum corrections modify the t_c singularity in two-dimensional dilaton gravity. In particular, the backreaction of this bouncing geodesic on the geometry smooths out the t_c singularity. However, this does not mean that the black hole singularity itself is resolved. By following the backreacted geodesic saddle in a steepest descent analysis, I will show that the black hole singularity physics instead gets encoded in a subtle way near the coincident point singularities. I will conclude by discussing how such a signature is consistent with the structure of the OPE in higher-dimensional CFTs. Based on work to appear soon with Adam Levine and Steve Shenker.",
+      "date": "2027-09-23",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "PHYSICAL OPERATOR ALGEBRAS IN TTbar DEFORMATIONS OF CFTs",
+      "speaker": "Massimo Porrati",
+      "affiliation": "NYU",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "In this talk, I review a novel approach to the problem of defining physical charged operators in gauge theories. It employs an automorphism mapping the algebra of local charged operators into a (non-local) algebra of physical operators. The automorphism is described by a formally unitary intertwiner, which maps the exact BRST operator of the theory into a simpler one. I apply the method to TTbar deformations of conformal field theories (CFT) and define the cohomology of physical states. The physical fields of the TTbar theory, obtained by dressing primaries of the CFT, are explicitly found.",
+      "date": "2027-09-30",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "Ginzburg-Landau descriptions and RG flows between minimal models",
+      "speaker": "Andrei Katsevich",
+      "affiliation": "Princeton University",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "In this talk, I will review our recent conjectures for GL description of minimal models: cubic two-field PT-symmetric field theory for D series M(3,8) minimal model, N=1 SUSY exceptional (D,E) SM(12) model, and the quintic i\\phi^5 description of the tricritical Yang-Lee M(2,7) model. I will discuss how to construct these descriptions and test their identification with minimal models based on operator identifications, Operator Product Expansions, Renormalization Group flows, eps-expansions near upper critical dimensions, and integrability. Particular attention will be given to sphere free energy and finite-temperature observables, including thermal free energy, thermal masses, and one-point functions. These quantities probe different aspects of the conformal data in d=2. Together, these methods provide evidence for the proposed descriptions and a route to studying the corresponding universality classes beyond two dimensions.",
+      "date": "2027-10-07",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "Quantum Field Theory in AdS",
+      "speaker": "Ziming Ji",
+      "affiliation": "Northeastern",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "Anti-de Sitter (AdS) space provides an infrared regulator for quantum field theory and a boundary perspective on strong dynamics. I will discuss how boundary conditions reveal mass generation and phase transitions as asymptotically free theories interpolate between weak coupling and flat space. Examples from two-dimensional models and four-dimensional $\\mathcal{N}=2$ gauge theories illustrate this perspective, including connections to Seiberg–Witten theory. I will also discuss proposals for $F_{\\mathrm{AdS}}$-maximization and an AdS $F$-theorem for boundary RG flows.",
+      "date": "2027-10-14",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Valentin Benedetti",
+      "affiliation": "ICTP",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-10-21",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Matthew Dodelson",
+      "affiliation": "Harvard University",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-10-28",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "Understanding some extended Magnetic Defects",
+      "speaker": "Sven Harder",
+      "affiliation": "UCLA",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "Magnetic defects in quantum field theory describe phenomena ranging from the worldlines of magnetic monopoles in particle physics to magnetic flux threaded through two-dimensional materials. We discuss what symmetries and anomalies imply for magnetic line defects in three- and four-dimensional gauge theories and follow their renormalization-group flow in three-dimensional gauge theories with many flavors of matter. At the critical point we find many conformal line defects, some of which become the worldlines of anyons in the neighboring gapped phases. We compute the scaling dimensions of their endpoints, which can probe the web of dualities in three dimensions.",
+      "date": "2027-11-04",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Yu-Hsien Du",
+      "affiliation": "MIT",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-11-11",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Hong Liu",
+      "affiliation": "MIT",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-11-19",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Aron Wall",
+      "affiliation": "Syracuse",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-12-02",
+      "series": "Wednesday Seminar",
+      "link": ""
+    },
+    {
+      "title": "",
+      "speaker": "Gordon Rogelberg",
+      "affiliation": "Yale",
+      "time": "2:00 PM",
+      "location": "313",
+      "description": "",
+      "date": "2027-12-10",
+      "series": "Wednesday Seminar",
       "link": ""
     }
   ]
